@@ -1,6 +1,6 @@
 {
   "name": "obj-flatten",
-  "version": "2.0.7",
+  "version": "2.0.8",
   "description": "Convert nested objects in flatten ones.",
   "main": "lib/index.js",
   "directories": {
